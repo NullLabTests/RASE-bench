@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "RASE-Bench: Recursive Agent Skill Evolution Benchmark"
+message: "If you use RASE-Bench in your research, please cite it as below."
+type: software
+authors:
+  - name: "Null Labs"
+  - name: "RASE-Bench Contributors"
+date-released: 2025
+version: 0.1.0
+repository-code: "https://github.com/NullLabTests/RASE-bench"
+license: "MIT"
+keywords:
+  - "recursive self-improvement"
+  - "agent evolution"
+  - "LLM benchmark"
+  - "meta-cognition"
+  - "collective intelligence"
+  - "AGI"

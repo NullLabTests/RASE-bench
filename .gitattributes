@@ -1,0 +1,42 @@
+# Auto-detect text files
+* text=auto
+
+# Python
+*.py text diff=python
+*.pyw text
+*.pyx text
+*.pxd text
+*.pxi text
+
+# Config and data
+*.json text
+*.yaml text
+*.yml text
+*.toml text
+*.cfg text
+*.ini text
+
+# Documentation
+*.md text
+*.rst text
+*.txt text
+*.tex text
+*.bib text
+
+# Shell scripts
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Git
+.gitattributes text
+.gitignore text
+
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.gguf binary
+*.bin binary
